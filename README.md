@@ -75,32 +75,66 @@ Let Ri = Rf = 10 KΩ
 **LPF:**
   **CIRCUIT DIAGRAM**
 
+  <img width="435" height="178" alt="image" src="https://github.com/user-attachments/assets/d79665e8-a925-4487-a967-366fd3489c99" />
+
+
 
   **MODEL GRAPH:**
 
+  <img width="390" height="215" alt="image" src="https://github.com/user-attachments/assets/0d26532f-ffcf-473d-9bd5-499db2ccb8b4" />
+
+  <img width="837" height="1279" alt="image" src="https://github.com/user-attachments/assets/102cdd7e-14e4-46f6-b11b-f5ebb3413e1d" />
+
+
+
 
   **TABULATION:**
+
+  <img width="403" height="287" alt="image" src="https://github.com/user-attachments/assets/f8290569-5821-4903-9baa-67e74ba113cc" />
+
  
 
 
 
 **HPF:**
   **CIRCUIT DIAGRAM**
+  <img width="420" height="328" alt="image" src="https://github.com/user-attachments/assets/3bb24b33-143c-4b76-b3d2-a66e0796e677" />
+
 
 
   **MODEL GRAPH:**
+  <img width="367" height="187" alt="image" src="https://github.com/user-attachments/assets/657a7a4f-af64-4d81-801a-55811e980335" />
+
+  <img width="816" height="1279" alt="image" src="https://github.com/user-attachments/assets/8db8a768-caf4-4afb-987a-917033d413a6" />
+
+
 
 
   **TABULATION:**
+
+  <img width="432" height="383" alt="image" src="https://github.com/user-attachments/assets/f1502f08-f999-4375-87c7-3124cd8a872a" />
+
 
   **BPF:**
   **CIRCUIT DIAGRAM**
 
+  <img width="491" height="252" alt="image" src="https://github.com/user-attachments/assets/167a66a0-5ddd-41d8-b093-b16790650054" />
+
+
 
   **MODEL GRAPH:**
 
+  <img width="457" height="262" alt="image" src="https://github.com/user-attachments/assets/ed54d9c7-656c-415d-b108-74e901fabb3f" />
+
+  <img width="868" height="1279" alt="image" src="https://github.com/user-attachments/assets/f924e1af-2c9d-473a-9af8-1951686b0b5a" />
+
+
+
 
   **TABULATION:**
+
+  <img width="486" height="356" alt="image" src="https://github.com/user-attachments/assets/007a0882-c72e-4a7d-95aa-442e68268462" />
+
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
@@ -113,6 +147,15 @@ Let Ri = Rf = 10 KΩ
  
   **LT SPICE**
   **CIRCUIT and Waveform**
+
+  <img width="758" height="1279" alt="image" src="https://github.com/user-attachments/assets/f6320917-9511-4962-93a9-40bf34fa690d" />
+
+  <img width="777" height="1280" alt="image" src="https://github.com/user-attachments/assets/be022515-ca92-4ae1-89f1-6b214e5d1a81" />
+
+  <img width="443" height="532" alt="image" src="https://github.com/user-attachments/assets/6519a0bc-d1aa-446f-9e31-2eb2430377e4" />
+
+
+
   
 
 **RESULT:**
